@@ -13,26 +13,26 @@ function renderHomeView() {
   notFoundSection.style.display = "none";
 
   const deckTemplateEl = document.querySelector("#deck-template");
-  const deckContainerEl = document.querySelector(".decks__list");
+  const deckContainerEl = document.querySelector(".gallery__list");
   deckContainerEl.innerHTML = "";
 
   function createDeckEl(item) {
     //clone template, customize it with content and return the complete element block
 
     const cloneEl = deckTemplateEl.content.querySelector("li").cloneNode(true);
-    const titleEl = (cloneEl.querySelector(".deck__title").textContent =
+    const titleEl = (cloneEl.querySelector(".card__title").textContent =
       item.name);
 
-    const colorEl = `deck_color_${hexToString(item.color)}`;
+    const colorEl = `card_color_${hexToString(item.color)}`;
     cloneEl.classList.add(colorEl);
 
-    const countEl = (cloneEl.querySelector(".deck__count").textContent =
+    const countEl = (cloneEl.querySelector(".card__count").textContent =
       `${item.cards.length} Cards`);
 
-    const linkEl = cloneEl.querySelector(".deck__link");
+    const linkEl = cloneEl.querySelector(".card__link");
     linkEl.href = `#carousel/${item.id}`;
 
-    const deleteBtn = cloneEl.querySelector(".deck__delete-btn");
+    const deleteBtn = cloneEl.querySelector(".card__delete-btn");
     deleteBtn.addEventListener("click", () => {
       cloneEl.remove();
     });
