@@ -11,3 +11,7 @@ My project in Triple Ten Software Engineering. It includes decks of flashcards, 
 
 - HTML
 - CSS
+
+## Deployed Site
+
+Check out [this site](https://varunpoddar-127.github.io/ai-se_project_flashcards))
