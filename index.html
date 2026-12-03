@@ -52,6 +52,30 @@
         </div>
       </section>
 
+      <section class="gallery" id="deck-view">
+        <div class="gallery__header">
+          <h2 class="gallery__title gallery__title_align_left"></h2>
+          <button
+            aria-label="Practice"
+            type="button"
+            class="gallery__practice-btn"
+          >
+            Practice
+          </button>
+        </div>
+
+        <div class="wrapping-row">
+          <ul class="gallery__list wrapping-row__display-contents"></ul>
+          <button
+            aria-label="Add new card."
+            type="button"
+            class="gallery__new-card-btn"
+          >
+            + New Card
+          </button>
+        </div>
+      </section>
+
       <section id="carousel" class="carousel">
         <h2 class="carousel__title">HTML Tags Deck · 1/10</h2>
         <div class="carousel__row">
@@ -86,7 +110,7 @@
     </footer>
 
     <template id="deck-template">
-      <li class="card card_color_green">
+      <li class="card">
         <a href="#" class="card__link"></a>
         <h3 class="card__title"></h3>
         <div class="card__row">
@@ -97,6 +121,29 @@
             class="card__delete-btn"
           >
             <img src="./assets/images/delete.svg" alt="Delete deck" />
+          </button>
+        </div>
+      </li>
+    </template>
+
+
+    <template id="card-template">
+      <li class="card">
+        <h3 class="card__title card__title_align_left"></h3>
+        <div class="card__row">
+          <button
+            aria-label="Flip this card."
+            type="button"
+            class="card__flip-btn"
+          >
+            <img src="./assets/images/flip.svg" alt="Flip card" />
+          </button>
+          <button
+            aria-label="Delete this card."
+            type="button"
+            class="card__delete-btn"
+          >
+            <img src="./assets/images/delete.svg" alt="Delete card" />
           </button>
         </div>
       </li>

@@ -33,6 +33,10 @@
   background-color: #f5d770;
 }
 
+.card_color_white {
+  background-color: #fff;
+}
+
 .card__link {
   position: absolute;
   inset: 0;
@@ -44,6 +48,10 @@
   font-weight: 700;
   line-height: 1.2;
   margin: 0 auto;
+}
+
+.card__title_align_left {
+  margin: 0;
 }
 
 .card__row {
@@ -67,5 +75,17 @@
 }
 
 .card__delete-btn:hover {
+  opacity: 100%;
+}
+
+.card__flip-btn {
+  background-color: transparent;
+  opacity: 50%;
+  width: 24px;
+  height: 24px;
+  z-index: 2;
+}
+
+.card__flip-btn:hover {
   opacity: 100%;
 }

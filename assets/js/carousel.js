@@ -29,6 +29,15 @@ function renderCarouselView(deck) {
   }
 
   function updateArrows() {
+    if (deck.cards.length === 0) {
+      disableButton(leftBtn);
+      disableButton(rightBtn);
+      disableButton(flipBtn);
+      return;
+    }
+
+    enableButton(flipBtn);
+
     if (currentIndex === 0) {
       disableButton(leftBtn);
     } else {
@@ -43,6 +52,13 @@ function renderCarouselView(deck) {
   }
 
   function updateDisplay() {
+    if (deck.cards.length === 0) {
+      titleEl.textContent = `${deck.name} · 0/0`;
+      cardTextEl.textContent = "No cards in this deck.";
+      updateArrows();
+      return;
+    }
+
     const currentCard = deck.cards[currentIndex];
     if (showingQuestion == true) {
       cardTextEl.textContent = currentCard.question;
@@ -56,30 +72,30 @@ function renderCarouselView(deck) {
     updateArrows();
   }
 
-  rightBtn.addEventListener("click", () => {
+  rightBtn.onclick = () => {
     if (currentIndex < deck.cards.length - 1) {
       currentIndex++;
       showingQuestion = true;
       updateDisplay();
     }
-  });
+  };
 
-  leftBtn.addEventListener("click", () => {
+  leftBtn.onclick = () => {
     if (currentIndex > 0) {
       currentIndex--;
       showingQuestion = true;
       updateDisplay();
     }
-  });
+  };
 
-  flipBtn.addEventListener("click", () => {
+  flipBtn.onclick = () => {
     if (!showingQuestion) {
       showingQuestion = true;
     } else {
       showingQuestion = false;
     }
     updateDisplay();
-  });
+  };
 
   updateDisplay();
 }
