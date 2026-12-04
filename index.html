@@ -45,7 +45,7 @@
           <button
             aria-label="Add new deck."
             type="button"
-            class="gallery__new-card-btn"
+            class="gallery__new-deck-btn"
           >
             + New Deck
           </button>
@@ -69,7 +69,7 @@
           <button
             aria-label="Add new card."
             type="button"
-            class="gallery__new-card-btn"
+            class="gallery__new-card-btn gallery__new-card-btn_location_deck-view"
           >
             + New Card
           </button>
@@ -78,7 +78,7 @@
 
       <section id="carousel" class="carousel">
         <h2 class="carousel__title">HTML Tags Deck · 1/10</h2>
-        <div class="carousel__row">
+        <div class="carousel__grid">
           <button
             type="button"
             aria-label="Go to previous card in deck"
@@ -92,12 +92,12 @@
             aria-label="Go to next card in deck"
             class="carousel__btn carousel__btn_type_right"
           ></button>
+          <button
+            type="button"
+            aria-label="Flip card in deck"
+            class="carousel__btn carousel__btn_type_flip"
+          ></button>
         </div>
-        <button
-          type="button"
-          aria-label="Flip card in deck"
-          class="carousel__btn carousel__btn_type_flip"
-        ></button>
       </section>
 
       <section id="not-found" class="not-found">

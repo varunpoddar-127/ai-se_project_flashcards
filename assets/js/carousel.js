@@ -18,6 +18,7 @@ function renderCarouselView(deck) {
   //clear then set colors
   removeColorClasses(cardEl);
   cardEl.classList.add(`carousel__card_color_${hexToString(deck.color)}`);
+  cardTextEl.classList.remove("carousel__card-text_type_answer");
 
   function disableButton(buttonEl) {
     buttonEl.classList.add("carousel__btn_disabled");
@@ -62,9 +63,11 @@ function renderCarouselView(deck) {
     const currentCard = deck.cards[currentIndex];
     if (showingQuestion == true) {
       cardTextEl.textContent = currentCard.question;
+      cardTextEl.classList.remove("carousel__card-text_type_answer");
       cardEl.classList.remove("carousel__card_color_white");
     } else {
       cardTextEl.textContent = currentCard.answer;
+      cardTextEl.classList.add("carousel__card-text_type_answer");
       cardEl.classList.add("carousel__card_color_white");
     }
     titleEl.textContent = `${deck.name} · ${currentIndex + 1}/${deck.cards.length}`;

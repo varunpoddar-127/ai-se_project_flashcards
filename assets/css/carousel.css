@@ -14,15 +14,37 @@
   margin-bottom: 32px;
 }
 
-.carousel__row {
-  display: flex;
+.carousel__grid {
+  display: grid;
+  grid-template-areas:
+    "left-btn card right-btn"
+    ". flip-btn .";
+  grid-template-columns: 44px minmax(0, min(440px, calc(100vw - 208px))) 44px;
   justify-content: center;
   align-items: center;
   gap: 20px;
 }
 
+.carousel__btn_type_left {
+  grid-area: left-btn;
+}
+
 .carousel__card {
-  width: 440px;
+  grid-area: card;
+}
+
+.carousel__btn_type_right {
+  grid-area: right-btn;
+}
+
+.carousel__btn_type_flip {
+  grid-area: flip-btn;
+  justify-self: center;
+}
+
+.carousel__card {
+  width: 100%;
+  max-width: 440px;
   height: 300px;
   border-radius: 16px;
   display: flex;
@@ -30,6 +52,7 @@
   align-items: center;
   background-color: #64d583;
   padding: 20px;
+  box-sizing: border-box;
 }
 
 .carousel__card_color_green {
@@ -57,7 +80,7 @@
 }
 
 .carousel__card_color_white {
-  background-color: #dddddd;
+  background-color: #fff;
 }
 
 .carousel__card-text {
@@ -122,3 +145,4 @@
 .carousel__btn_type_flip:hover::before {
   opacity: 100%;
 }
+

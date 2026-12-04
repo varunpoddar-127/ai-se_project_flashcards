@@ -23,6 +23,7 @@
   list-style-type: none;
 }
 
+.gallery__new-deck-btn,
 .gallery__new-card-btn {
   font-weight: 700;
   font-size: 24px;
@@ -34,6 +35,7 @@
   border-radius: 12px;
 }
 
+.gallery__new-deck-btn:hover,
 .gallery__new-card-btn:hover {
   background-color: #c5c5c5;
   color: #1a1a1a;
