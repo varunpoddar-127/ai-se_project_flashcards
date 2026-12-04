@@ -1,12 +1,14 @@
 import { hexToString } from "./colors.js";
 
 function renderDeckView(deck) {
+  const pageEl = document.querySelector(".page");
   const deckViewSection = document.querySelector("#deck-view");
   const titleEl = deckViewSection.querySelector(".gallery__title");
   const cardListEl = deckViewSection.querySelector(".gallery__list");
   const cardTemplateEl = document.querySelector("#card-template");
   const practiceBtn = deckViewSection.querySelector(".gallery__practice-btn");
 
+  pageEl.classList.remove("page_no-mobile-bar");
   titleEl.textContent = deck.name;
   cardListEl.innerHTML = "";
 

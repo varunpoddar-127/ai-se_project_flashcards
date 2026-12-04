@@ -1,6 +1,9 @@
 import { hexToString, removeColorClasses } from "./colors.js";
 
 function renderCarouselView(deck) {
+  const pageEl = document.querySelector(".page");
+  pageEl.classList.add("page_no-mobile-bar");
+
   let currentIndex = 0;
   let showingQuestion = true;
 

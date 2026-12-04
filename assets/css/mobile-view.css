@@ -33,6 +33,14 @@
     padding-bottom: 100px;
   }
 
+  .footer {
+    position: fixed;
+    right: 15px;
+    bottom: 20px;
+    left: 15px;
+    z-index: 4;
+  }
+
   .page::after {
     content: "";
     position: fixed;
@@ -43,6 +51,10 @@
     background: linear-gradient(to bottom, transparent 0%, #ececec 35%);
     pointer-events: none;
     z-index: 3;
+  }
+
+  .page_no-mobile-bar::after {
+    display: none;
   }
 
   .gallery__new-deck-btn,
@@ -103,10 +115,6 @@
     padding-bottom: 12px;
   }
 
-  .page:has(.page__main-content_location_carousel)::after {
-    display: none;
-  }
-
   .page:has(.page__main-content_location_carousel) .header__link {
     font-size: 14px;
   }
@@ -150,7 +158,6 @@
     height: auto;
     aspect-ratio: 257 / 306;
     justify-self: center;
-    box-shadow: 0 8px 18px rgb(0 0 0 / 25%);
   }
 
   .carousel__grid .carousel__btn {
@@ -183,6 +190,10 @@
 
   .page:has(.page__main-content_location_carousel) .footer {
     margin-top: auto;
+  }
+
+  .page_no-mobile-bar .footer {
+    position: static;
   }
 
   .page:has(.page__main-content_location_carousel) .footer__text {

@@ -8,6 +8,7 @@ const deckViewSection = document.querySelector("#deck-view");
 const carouselSection = document.querySelector("#carousel");
 const notFoundSection = document.querySelector("#not-found");
 const mainEl = document.querySelector(".page__main-content");
+const pageEl = document.querySelector(".page");
 
 function showOnlySection(section, display = "block") {
   [homeSection, deckViewSection, carouselSection, notFoundSection].forEach(
@@ -20,6 +21,7 @@ function showOnlySection(section, display = "block") {
 
 function renderHomeView() {
   showOnlySection(homeSection);
+  pageEl.classList.remove("page_no-mobile-bar");
 
   const deckTemplateEl = document.querySelector("#deck-template");
   const deckContainerEl = homeSection.querySelector(".gallery__list");
@@ -62,6 +64,7 @@ function renderHomeView() {
 
 function renderNotFoundView() {
   showOnlySection(notFoundSection);
+  pageEl.classList.add("page_no-mobile-bar");
   mainEl.classList.remove("page__main-content_location_carousel");
 }
 
