@@ -1,17 +1,41 @@
 # Flashcard App
 
-My project in Triple Ten Software Engineering. It includes decks of flashcards, that can be used in a carousel.
+A browser-based flashcard app for exploring software engineering topics and
+practicing with question-and-answer cards.
 
 ## Features
 
-- Color co-ordinated cards
-- Imported datasets on key themes
+### Deck View
+
+- Browse color-coded decks and see how many cards each contains.
+- Open a deck to review its cards and flip individual cards to reveal answers.
+- Remove cards from a deck.
+
+### Practice View
+
+- Practice a deck in a focused, one-card-at-a-time carousel.
+- Flip between questions and answers, and navigate to the previous or next card.
+- See your current position in the deck; navigation controls are disabled at
+  the beginning and end.
+
+### Topics
+
+Preloaded decks cover HTML and semantic markup, CSS fundamentals, the box model
+and Flexbox, JavaScript fundamentals, functions, arrays and the DOM, Git,
+developer tools, and general web technology terms.
+
+### Responsive Design
+
+The deck library and deck views adapt to smaller screens with a single-column
+card layout and mobile actions. The practice carousel also rearranges its card
+and controls for mobile screens.
 
 ## Technologies
 
 - HTML
 - CSS
+- JavaScript
 
 ## Deployed Site
 
-Check out [this site](https://varunpoddar-127.github.io/ai-se_project_flashcards))
+Visit the [Flashcard App](https://varunpoddar-127.github.io/ai-se_project_flashcards).
